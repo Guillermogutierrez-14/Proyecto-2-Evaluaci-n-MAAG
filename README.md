@@ -4,7 +4,7 @@
 El proyecto se llama MAAG, que son nuestras iniciales y también significa Monitorización y Automatización de Auditoría Gestionada.
 
 ## Objetivo general
-(Escribe aquí el objetivo general)
+Desarrollar un sistema en Linux que **automatice la auditoría básica y la gestión de seguridad**, incluyendo monitorización de red, verificación de integridad y copias de seguridad cifradas, con visualización mediante dashboard web. :contentReference[oaicite:3]{index=3}
 
 ## Objetivos específicos
 MAAG es un sistema que:
